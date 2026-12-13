@@ -1,0 +1,110 @@
+[
+  {
+    "id": 1,
+    "nama": "Whopper",
+    "kategori": "burgers",
+    "harga": 52000,
+    "kalori": 657,
+    "deskripsi": "Daging sapi panggang api, tomat, selada, bawang, acar, dan saus khas di roti wijen.",
+    "gambar": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=900&q=85"
+  },
+  {
+    "id": 2,
+    "nama": "Double Cheeseburger",
+    "kategori": "burgers",
+    "harga": 47000,
+    "kalori": 450,
+    "deskripsi": "Dua patty sapi juicy dengan keju leleh, acar, mustard, dan saus tomat.",
+    "gambar": "https://images.unsplash.com/photo-1553979459-d2229ba7433b?auto=format&fit=crop&w=900&q=85"
+  },
+  {
+    "id": 3,
+    "nama": "King Chicken Fillet",
+    "kategori": "chicken",
+    "harga": 39000,
+    "kalori": 510,
+    "deskripsi": "Fillet ayam renyah dengan selada segar dan saus mayo lembut dalam roti empuk.",
+    "gambar": "https://images.unsplash.com/photo-1606755962773-d324e0a13086?auto=format&fit=crop&w=900&q=85"
+  },
+  {
+    "id": 4,
+    "nama": "BBQ Beefacon",
+    "kategori": "burgers",
+    "harga": 56000,
+    "kalori": 690,
+    "deskripsi": "Burger sapi panggang dengan beef bacon, keju, dan saus BBQ smoky.",
+    "gambar": "https://images.unsplash.com/photo-1571091718767-18b5b1457add?auto=format&fit=crop&w=900&q=85"
+  },
+  {
+    "id": 5,
+    "nama": "King Chicken Wings",
+    "kategori": "chicken",
+    "harga": 36000,
+    "kalori": 430,
+    "deskripsi": "Sayap ayam berbumbu yang gurih dan renyah, cocok untuk dinikmati bersama.",
+    "gambar": "https://images.unsplash.com/photo-1527477396000-e27163b481c2?auto=format&fit=crop&w=900&q=85"
+  },
+  {
+    "id": 6,
+    "nama": "King Fries",
+    "kategori": "sides",
+    "harga": 18000,
+    "kalori": 320,
+    "deskripsi": "Kentang goreng keemasan dengan bagian luar renyah dan bagian dalam lembut.",
+    "gambar": "https://images.unsplash.com/photo-1573080496219-bb080dd4f877?auto=format&fit=crop&w=900&q=85"
+  },
+  {
+    "id": 7,
+    "nama": "Onion Rings",
+    "kategori": "sides",
+    "harga": 20000,
+    "kalori": 280,
+    "deskripsi": "Irisan bawang berbalut tepung renyah, digoreng hingga keemasan.",
+    "gambar": "https://images.unsplash.com/photo-1639024471283-03518883512d?auto=format&fit=crop&w=900&q=85"
+  },
+  {
+    "id": 8,
+    "nama": "Hershey's Sundae Pie",
+    "kategori": "sides",
+    "harga": 22000,
+    "kalori": 310,
+    "deskripsi": "Pie cokelat lembut dengan lapisan krim dan taburan cokelat yang manis.",
+    "gambar": "https://images.unsplash.com/photo-1563805042-7684c019e1cb?auto=format&fit=crop&w=900&q=85"
+  },
+  {
+    "id": 9,
+    "nama": "Chocolate Sundae",
+    "kategori": "sides",
+    "harga": 16000,
+    "kalori": 240,
+    "deskripsi": "Es krim lembut vanilla dengan siraman saus cokelat.",
+    "gambar": "https://images.unsplash.com/photo-1560008581-09826d1de69e?auto=format&fit=crop&w=900&q=85"
+  },
+  {
+    "id": 10,
+    "nama": "Iced Coca-Cola",
+    "kategori": "drinks",
+    "harga": 14000,
+    "kalori": 150,
+    "deskripsi": "Minuman soda dingin yang menyegarkan, disajikan dengan es.",
+    "gambar": "https://images.unsplash.com/photo-1554866585-cd94860890b7?auto=format&fit=crop&w=900&q=85"
+  },
+  {
+    "id": 11,
+    "nama": "Iced Lemon Tea",
+    "kategori": "drinks",
+    "harga": 15000,
+    "kalori": 120,
+    "deskripsi": "Teh lemon dingin dengan rasa manis segar untuk menemani santapanmu.",
+    "gambar": "https://images.unsplash.com/photo-1556679343-c7306c1976bc?auto=format&fit=crop&w=900&q=85"
+  },
+  {
+    "id": 12,
+    "nama": "Mineral Water",
+    "kategori": "drinks",
+    "harga": 10000,
+    "kalori": 0,
+    "deskripsi": "Air mineral dingin untuk pilihan minum yang ringan dan menyegarkan.",
+    "gambar": "https://images.unsplash.com/photo-1602143407151-7111542de6e8?auto=format&fit=crop&w=900&q=85"
+  }
+]

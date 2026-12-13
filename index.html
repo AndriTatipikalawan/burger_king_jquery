@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#F5EBDC">
+  <meta name="description" content="Pesan burger favoritmu dengan mudah. Jelajahi menu dan temukan promo spesial hari ini.">
+  <title>BK Bites — Pesan Favoritmu</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar page-shell" aria-label="Navigasi utama">
+      <a class="brand" href="#" aria-label="BK Bites, beranda">
+        <span class="brand-mark" aria-hidden="true">
+          <span class="brand-mark-top">BURGER</span>
+          <span class="brand-mark-bottom">KING</span>
+        </span>
+        <span class="brand-caption">YOUR TASTE, YOUR WAY</span>
+      </a>
+
+      <div class="nav-links" aria-label="Menu navigasi">
+        <a href="#menu">Menu</a>
+        <a href="#promo">Promo</a>
+      </div>
+
+      <button class="cart-trigger" type="button" aria-controls="cart-sidebar" aria-expanded="false">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M3 4h2l2.1 10.1a2 2 0 0 0 2 1.6h8.2a2 2 0 0 0 1.9-1.4L21 8H6"></path>
+          <circle cx="10" cy="20" r="1"></circle>
+          <circle cx="18" cy="20" r="1"></circle>
+        </svg>
+        <span class="cart-trigger-label">Keranjang</span>
+        <span class="cart-badge" id="cart-count" aria-label="0 item di keranjang">0</span>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero page-shell" id="promo" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <span class="eyebrow"><span class="eyebrow-dot"></span> PROMO SPESIAL HARI INI</span>
+        <h1 id="hero-title">Lapar? Saatnya<br><span>makan enak!</span></h1>
+        <p>Gigitan pertama selalu jadi favorit. Temukan menu andalanmu dan nikmati momen lezat hari ini.</p>
+        <a class="button button-light" href="#menu">
+          Jelajahi menu <span aria-hidden="true">→</span>
+        </a>
+        <div class="hero-note">
+          <span class="hero-note-icon" aria-hidden="true">✦</span>
+          <span>Dibuat fresh, disajikan dengan cinta</span>
+        </div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="hero-sun"></div>
+        <span class="hero-spark spark-one">✦</span>
+        <span class="hero-spark spark-two">✦</span>
+        <div class="hero-food">
+          <div class="burger-bun burger-top">
+            <i></i><i></i><i></i><i></i><i></i><i></i>
+          </div>
+          <div class="burger-layer lettuce"></div>
+          <div class="burger-layer cheese"></div>
+          <div class="burger-layer patty"></div>
+          <div class="burger-layer sauce"></div>
+          <div class="burger-bun burger-bottom"></div>
+          <span class="food-shadow"></span>
+        </div>
+        <span class="hero-sticker">SO<br>GOOD!</span>
+      </div>
+      <div class="hero-pagination" aria-hidden="true"><span></span><i></i><i></i></div>
+    </section>
+
+    <section class="menu-section page-shell" id="menu" aria-labelledby="menu-title">
+      <div class="section-heading">
+        <div>
+          <span class="section-kicker">PILIHAN LEZAT</span>
+          <h2 id="menu-title">Menu favoritmu</h2>
+        </div>
+        <p>Temukan teman terbaik untuk mengisi harimu.</p>
+      </div>
+
+      <div class="menu-toolbar">
+        <form class="search-form" role="search" action="#">
+          <label class="sr-only" for="search-input">Cari menu</label>
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="10.8" cy="10.8" r="6.8"></circle>
+            <path d="m16 16 4.5 4.5"></path>
+          </svg>
+          <input id="search-input" name="q" type="search" placeholder="Cari menu favoritmu..." autocomplete="off">
+          <button type="submit" class="sr-only">Cari</button>
+        </form>
+
+        <div class="category-list" role="group" aria-label="Filter kategori menu">
+          <button class="category-chip is-active" type="button" aria-pressed="true" data-category="all">Semua</button>
+          <button class="category-chip" type="button" aria-pressed="false" data-category="burgers">Burgers</button>
+          <button class="category-chip" type="button" aria-pressed="false" data-category="chicken">Chicken</button>
+          <button class="category-chip" type="button" aria-pressed="false" data-category="sides">Sides</button>
+          <button class="category-chip" type="button" aria-pressed="false" data-category="drinks">Drinks</button>
+        </div>
+      </div>
+
+      <div class="menu-grid" id="menu-container" aria-live="polite" aria-label="Daftar menu">
+        <!-- Kartu menu dimuat dari menu.json menggunakan AJAX. -->
+      </div>
+      <div class="menu-loading" id="menu-loading" aria-hidden="true">
+        <span></span><span></span><span></span>
+      </div>
+      <p class="menu-status" id="menu-status" role="status" hidden></p>
+    </section>
+
+    <section class="bottom-promo page-shell" aria-label="Informasi pemesanan">
+      <div class="bottom-promo-icon" aria-hidden="true">♨</div>
+      <div>
+        <strong>Selalu fresh, selalu bikin happy.</strong>
+        <p>Menu favoritmu siap menemani hari.</p>
+      </div>
+      <a href="#menu" class="text-link">Lihat menu <span aria-hidden="true">→</span></a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="page-shell footer-inner">
+      <a class="footer-brand" href="#" aria-label="BK Bites, kembali ke atas">BK <span>BITES</span></a>
+      <p>Rasa favorit, momen istimewa.</p>
+      <span class="footer-copyright">© 2026 BK Bites</span>
+    </div>
+  </footer>
+
+  <div class="overlay" id="page-overlay" hidden></div>
+
+  <section class="detail-modal" id="menu-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <button class="icon-button modal-close" type="button" aria-label="Tutup detail menu">
+      <span aria-hidden="true">×</span>
+    </button>
+    <div class="modal-image-placeholder" aria-hidden="true"><img id="modal-image" src="" alt=""></div>
+    <div class="modal-content">
+      <span class="section-kicker">DETAIL MENU</span>
+      <h2 id="modal-title">Nama Menu</h2>
+      <p class="modal-description">Deskripsi menu akan ditampilkan di sini.</p>
+      <span class="modal-calories" id="modal-calories"></span>
+      <fieldset class="customization-group">
+        <legend>Tambahan</legend>
+        <label class="option-row"><span><input type="checkbox" name="menu-extra" value="cheese" data-price="5000"> Extra Cheese</span><span>+ Rp 5.000</span></label>
+        <label class="option-row"><span><input type="checkbox" name="menu-extra" value="upsize" data-price="10000"> Upsize Meal</span><span>+ Rp 10.000</span></label>
+      </fieldset>
+      <label class="notes-label" for="menu-notes">Catatan khusus <span>(opsional)</span></label>
+      <textarea id="menu-notes" rows="3" placeholder="Contoh: saus dipisah..."></textarea>
+      <button class="button button-primary modal-add-button" type="button">Tambah ke keranjang <span class="modal-add-price">Rp 0</span></button>
+    </div>
+  </section>
+
+  <aside class="cart-sidebar" id="cart-sidebar" aria-labelledby="cart-title" aria-hidden="true" inert>
+    <div class="cart-header">
+      <div>
+        <span class="section-kicker">SIAP DINIKMATI</span>
+        <h2 id="cart-title">Keranjangmu <span id="cart-sidebar-count">(0)</span></h2>
+      </div>
+      <button class="icon-button cart-close" type="button" aria-label="Tutup keranjang">
+        <span aria-hidden="true">×</span>
+      </button>
+    </div>
+    <div class="cart-body" id="cart-items" aria-live="polite">
+      <div class="cart-empty">
+        <span class="empty-cart-icon" aria-hidden="true">♡</span>
+        <h3>Keranjang masih kosong</h3>
+        <p>Yuk, pilih menu favoritmu dulu!</p>
+        <a class="button button-outline" href="#menu">Lihat menu</a>
+      </div>
+    </div>
+    <div class="cart-footer">
+      <div class="cart-totals">
+        <div class="cart-total-row"><span>Subtotal</span><strong id="cart-subtotal">Rp 0</strong></div>
+        <div class="cart-total-row"><span>Pajak restoran (10%)</span><strong id="cart-tax">Rp 0</strong></div>
+        <div class="cart-total-row cart-grand-total"><span>Total akhir</span><strong id="cart-total">Rp 0</strong></div>
+      </div>
+      <p class="cart-message" id="cart-message" role="status" hidden></p>
+      <form class="checkout-form" id="checkout-form">
+        <label for="customer-name">Nama pelanggan</label>
+        <input id="customer-name" name="customerName" type="text" maxlength="80" autocomplete="name" placeholder="Masukkan nama" required>
+        <p class="checkout-privacy-note">Nama hanya digunakan untuk struk pada halaman ini.</p>
+        <button class="button button-primary checkout-button" id="checkout-submit" type="submit" disabled>
+          <span>Pesan Sekarang</span><span aria-hidden="true">→</span>
+        </button>
+        <div class="checkout-loading" id="checkout-loading" role="status" hidden>
+          <span class="loading-spinner" aria-hidden="true"></span>
+          <span>Memproses pesanan...</span>
+        </div>
+      </form>
+      <p class="cart-footer-note">Checkout ini adalah simulasi dan tidak memproses pembayaran.</p>
+    </div>
+  </aside>
+
+  <section class="receipt-modal" id="receipt-modal" role="dialog" aria-modal="true" aria-labelledby="receipt-title" hidden>
+    <button class="icon-button receipt-close" type="button" aria-label="Tutup struk">
+      <span aria-hidden="true">×</span>
+    </button>
+    <div class="receipt-heading">
+      <span class="receipt-check" aria-hidden="true">✓</span>
+      <span class="section-kicker">PESANAN DITERIMA</span>
+      <h2 id="receipt-title">Terima kasih!</h2>
+      <p id="receipt-customer"></p>
+    </div>
+    <div class="receipt-queue">
+      <span>Nomor antrean</span>
+      <strong id="receipt-queue-number"></strong>
+    </div>
+    <div class="receipt-lines" id="receipt-items"></div>
+    <div class="receipt-totals">
+      <div class="cart-total-row"><span>Subtotal</span><strong id="receipt-subtotal"></strong></div>
+      <div class="cart-total-row"><span>Pajak restoran (10%)</span><strong id="receipt-tax"></strong></div>
+      <div class="cart-total-row cart-grand-total"><span>Total</span><strong id="receipt-total"></strong></div>
+    </div>
+    <p class="receipt-reference" id="receipt-reference"></p>
+    <button class="button button-primary receipt-done" type="button">Selesai</button>
+  </section>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+  <script src="app.js"></script>
+</body>
+</html>
